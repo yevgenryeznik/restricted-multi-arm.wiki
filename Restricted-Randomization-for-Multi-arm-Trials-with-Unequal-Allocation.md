@@ -49,7 +49,7 @@ $$
 P_k(j) = \frac{\rho_k\left(\rho_k/\frac{N_k(j-1)}{j-1}\right)^\gamma}{\sum\limits_{k=1}^K \rho_k\left(\rho_k/\frac{N_k(j-1)}{j-1}\right)^\gamma}, \quad k = 1, \ldots, K.
 $$
 
-vii) **Min**imum **Q**uadratic **D**istance Constrained Balance Randomization (_**MinQD**_($\eta$)): The design was proposed by Titterington (1983), in the context of multi-arm randomized trials with covariate-adaptive randomization and balanced allocation. Here we consider an extension of this procedure to clinical trials with unequal allocation.
+vii) **Min**imum **Q**uadratic **D**istance Constrained Balance Randomization, _**MinQD**_$(\eta)$: The design was proposed by Titterington (1983), in the context of multi-arm randomized trials with covariate-adaptive randomization and balanced allocation. Here we consider an extension of this procedure to clinical trials with unequal allocation.
 
 Consider a point in the trial when $j−1$ subjects have been randomized among the $K$ treatments, and let denote the corresponding treatment numbers $\left(\sum\limits_{k=1}^K{N_k(j-1)} = j-1\right)$. The randomization rule for the $j^\text{th}$ subject is as follows:
 
@@ -64,7 +64,7 @@ N_i(j-1), & i \ne k
 \right.
 $$
 
-  b) The treatment randomization probabilities for the $j^\text{th}$ subject ($P_1(j), P_2(j), \ldots, P_K(j)$) are determined as a solution to the constrained optimization problem:
+  b) The treatment randomization probabilities for the $j^\text{th}$ subject $(P_1(j), P_2(j), \ldots, P_K(j))$ are determined as a solution to the constrained optimization problem:
   
 $$
 \begin{array}{l}
@@ -75,11 +75,11 @@ $$
 $$
 
 where $\eta$ is the user-defined parameter ($0 \leq \eta \leq 1$) that controls degree of randomness ($\eta=0$ is the most random, and $\eta=1$
-is almost deterministic procedure).
+is almost a deterministic procedure).
 
-viii) **Max**imum **Ent**ropy Constraint Balance Randomization (_**MaxEnt**_($\eta$)): The design was proposed by Klotz (1978), in the context of multi-arm randomized trials with covariate-adaptive randomization and balanced allocation. Here we consider an extension of this procedure to clinical trials with unequal allocation. 
+viii) **Max**imum **Ent**ropy Constraint Balance Randomization, _**MaxEnt**_$(\eta)$: The design was proposed by Klotz (1978), in the context of multi-arm randomized trials with covariate-adaptive randomization and balanced allocation. Here we consider an extension of this procedure to clinical trials with unequal allocation. 
 
-The _**MaxEnt**_ design follows the same idea as the _**MinQD**_($\eta$) design, except for step (b), in which the constrained optimization problem deals with minimization of the _Kullback-Leibler divergence_ between ($P_1(j), P_2(j), \ldots, P_k(j)$) and ($\rho_1, \rho_2, \ldots, \rho_K$):
+The _**MaxEnt**_ design follows the same idea as the _**MinQD**_$(\eta)$ design, except for step (b), in which the constrained optimization problem deals with minimization of the _Kullback-Leibler divergence_ between $(P_1(j), P_2(j), \ldots, P_k(j))$ and $(\rho_1, \rho_2, \ldots, \rho_K)$:
 
 $$
 \begin{array}{l}
@@ -101,7 +101,7 @@ $$
 Imb(n) = \sqrt{\sum\limits_{k=1}^K\left(N_k(n)-n\rho_k\right)^2}.
 $$
 
-For procedures that have the center of the probability mass at the point of perfect balance for every $n$, this measure can be interpreted as the momentum of probability mass (MPM). Thus, for any allocation step $j$, one can calculate
+For procedures that have the centre of the probability mass at the point of perfect balance for every $n$, this measure can be interpreted as the momentum of probability mass (MPM). Thus, for any allocation step $j$, one can calculate
 
 $$
 MPM(j) = \mathbf{E}\left[Imb(j)\right], \quad j = 1, 2, \ldots, n.
@@ -111,7 +111,7 @@ Small values of MPM are desirable throughout the course of the trial.
 
 ### Randomness
 
-Forcing index ($FI$) is considered as a measure of lack of randomness. For the $j^\text{th}$ subject, the $FI$ is the distance from the vector of conditional randomization probabilities $P(j) = \left(P_1(j),\ldots, P_K(j)\right)$ and the vector of target randomization probabilities 
+The forcing index $(FI)$ is considered as a measure of lack of randomness. For the $j^\text{th}$ subject, the $FI$ is the distance from the vector of conditional randomization probabilities $P(j) = \left(P_1(j),\ldots, P_K(j)\right)$ and the vector of target randomization probabilities 
 $ρ = \left(\rho_1,\ldots, \rho_K\right)$:
 
 $$
