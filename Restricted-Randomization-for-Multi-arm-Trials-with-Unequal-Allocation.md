@@ -1,6 +1,6 @@
 ## Notations
 
-$K$ -- number of treatments ($K\ge 2$).
+$K$ -- number of treatments ($K\geq 2$).
 
 $w_1:\ldots :w_K$ -- fixed _allocation ratio_; $w_k$'s are positive, not necessarily equal integers with the greatest common divisor of 1.
 
