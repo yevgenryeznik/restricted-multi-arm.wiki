@@ -22,13 +22,13 @@ $$
 P_k(j) = \rho_k, \quad k= 1, \ldots, K.
 $$
 
-ii) **P**ermuted **B**lock **D**esign (_**PBD**_$(\lambda))$: Let $W = w_1 + w_2 + \ldots + w_K$, and let $b = \lambda W$, where $\lambda$="_number of minimal balanced sets in the block of size_ $b$". Let $k^{(j-1)} = int\left(\frac{j-1}{b}\right)$ $(int(x)$ returns the greatest integer less than or equal to $x)$. In essence, it is the number of complete blocks among the first $j−1$ assignments. The conditional randomization probability for the _**PBD**_ design is given by [Zhao and Weng (2011), page 955, equation (5)]:
+ii) **P**ermuted **B**lock **D**esign, _**PBD**_$(\lambda)$: Let $W = w_1 + w_2 + \ldots + w_K$, and let $b = \lambda W$, where $\lambda$="_number of minimal balanced sets in the block of size_ $b$". Let $k^{(j-1)} = int\left(\frac{j-1}{b}\right)$ $(int(x)$ returns the greatest integer less than or equal to $x)$. In essence, it is the number of complete blocks among the first $j−1$ assignments. The conditional randomization probability for the _**PBD**_ design is given by [Zhao and Weng (2011), page 955, equation (5)]:
 
 $$
 P_k(j) = \frac{w_k\lambda(1 + k^{(j-1)})-N_k(j-1)}{b(1 + k^{(j-1)})-(j-1)}, \quad k = 1, \ldots, K.
 $$
 
-iii) **B**lock **U**rn **D**esign (_**BUD**_($\lambda$)): This design was proposed by Zhao and Weng (2011), to provide a more random design than the 
+iii) **B**lock **U**rn **D**esign, _**BUD**_$(\lambda)$: This design was proposed by Zhao and Weng (2011), to provide a more random design than the 
 _**PBD**_($\lambda$). Let $N_k(j-1)$ denote the number of treatment $K$ assignments among first $j−1$ subjects, and $k^{(j-1)} = \min\limits_{1\leq k \leq K}\left[int\left(\frac{N_k(j-1)}{w_k}\right)\right]$ denote the number of minimal balanced sets among the first $j−1$ assignments. Then subject $j$ is randomized to treatments with probabilities [Zhao and Weng (2011), page 955, equation (2)]:
 
 $$
